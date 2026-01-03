@@ -1,5 +1,5 @@
 command /bc <text>:
-    permission: op
+    permission: bc.use
     trigger:
         loop all players:
             play sound "block.note_block.pling" to loop-player
@@ -9,7 +9,7 @@ command /bc <text>:
             send "  " to loop-player
 
 command /broadcast <text>:
-    permission: op
+    permission: bc.use
     trigger:
         loop all players:
             play sound "block.note_block.pling" to loop-player
