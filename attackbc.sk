@@ -1,0 +1,19 @@
+command /bc <text>:
+    permission: op
+    trigger:
+        loop all players:
+            play sound "block.note_block.pling" to loop-player
+            send title "&6&lᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ" with subtitle "&a%arg 1%" to loop-player for 3 seconds
+            send "&6&lᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ:" to loop-player
+            send "&a%arg 1%" to loop-player
+            send "  " to loop-player
+
+command /broadcast <text>:
+    permission: op
+    trigger:
+        loop all players:
+            play sound "block.note_block.pling" to loop-player
+            send title "&6&lᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ" with subtitle "&a%arg 1%" to loop-player for 3 seconds
+            send "&6&lᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ:" to loop-player
+            send "&a%arg 1%" to loop-player
+            send "  " to loop-player
